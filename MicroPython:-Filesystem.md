@@ -39,7 +39,7 @@ And remove entries:
 
 ### Start up scripts
 
-There are two files that are treated specially by the ESP8266 when it starts up: `boot.py` and main.py. The boot.py script is executed first (if it exists) and then once it completes the main.py script is executed. You can create these files yourself and populate them with the code that you want to run when the device starts up.
+There are two files that are treated specially by the ESP8266 when it starts up: `boot.py` and `main.py`. The `boot.py` script is executed first (if it exists) and then once it completes the `main.py` script is executed. You can create these files yourself and populate them with the code that you want to run when the device starts up.
 
 ### Accessing the filesystem via WebREPL
 
