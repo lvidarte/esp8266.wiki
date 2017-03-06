@@ -1,7 +1,8 @@
 ### ESP-01 (14.3 x 24.8 mm)
 
 <img src="imgs/esp01/01-01.jpg" width="200" />
-
+<img src="imgs/esp01/01-02.jpg" width="200" />
+<img src="imgs/esp01/01-03.jpg" width="200" />
 
 ### ESP-02 (14.2 x 14.2 mm)
 
