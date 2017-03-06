@@ -66,12 +66,21 @@
 
 ### ESP-12 (24 x 16 mm)
 
+<img src="imgs/esp/12-01.png" />
+<img src="imgs/esp/12-02.png" />
+<img src="imgs/esp/12-03.png" />
 
 ### ESP-12E (24 x 16 mm)
 
+<img src="imgs/esp/12e-01.png" />
+<img src="imgs/esp/12e-02.png" />
+<img src="imgs/esp/12e-03.png" />
 
 ### ESP-12F (24 x 16 mm)
 
+<img src="imgs/esp/12f-01.png" />
+<img src="imgs/esp/12f-02.png" />
+<img src="imgs/esp/12f-03.png" />
 
 ### NodeMCU Amica
 
