@@ -1,4 +1,4 @@
-## 2. Getting a MicroPython REPL prompt
+## Getting a MicroPython REPL prompt
 
 REPL stands for [Read Evaluate Print Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop), and is the name given to the interactive MicroPython prompt that you can access on the ESP8266. Using the REPL is by far the easiest way to test out your code and run commands.
 
@@ -8,7 +8,7 @@ REPL stands for [Read Evaluate Print Loop](https://en.wikipedia.org/wiki/Read%E2
 
 There are two ways to access the REPL: either via a wired connection through the UART serial port, or via WiFi.
 
-### 2.1. REPL over the serial port
+### REPL over the serial port
 
 The REPL is always available on the UART0 serial peripheral, which is connected to the pins GPIO1 for TX and GPIO3 for RX. The baudrate of the REPL is 115200.
 
@@ -48,7 +48,7 @@ Testing
     >>> print("hello world")
     hello world
 
-### 2.2. WebREPL - REPL prompt over WiFi
+### WebREPL - REPL prompt over WiFi
 
 WebREPL allows you to use the Python prompt over WiFi, connecting through a browser. The latest versions of Firefox and Chrome are supported.
 
@@ -70,7 +70,7 @@ Follow the on-screen instructions and prompts. To make any changes active, you w
 
 To use WebREPL connect your computer to the ESP8266’s access point (ssid: MicroPython-xxxxxx, pass: micropythoN).
 
-### 2.3. Using the REPL
+### Using the REPL
 
 Once you have a prompt you can start experimenting! Anything you type at the prompt will be executed after you press the Enter key. MicroPython will run the code that you enter and print the result (if there is one). If there is an error with the text that you enter then an error message is printed.
 
@@ -84,7 +84,7 @@ If your board has an LED attached to GPIO2 (the ESP-12 modules do) then you can 
     >>> pin.high()
     >>> pin.low()
 
-### 2.3.1. Line editing
+#### Line editing
 
 * Left and Right keys to move the cursor
 * Delete and Backspace keys
