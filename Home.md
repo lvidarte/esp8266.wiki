@@ -23,4 +23,4 @@ History
 
 http://pensamiento-logico.rhcloud.com/esp8266-vs-arduino/
 
-[[/imgs/esp/comparison.jpg]]
+[[/imgs/esp/comparison.png]]
