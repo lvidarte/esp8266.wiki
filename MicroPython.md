@@ -17,19 +17,19 @@ MicroPython aims to implement the Python 3.4 standard, and most of the features 
 
 ## TOC
 
-* [[Installation|MicroPythonInstallation]]
-* Getting a MicroPython REPL prompt
-* The internal filesystem
-* Network - TCP sockets
-* GPIO Pins
-* Examples
-   * LED
-   * Button
-   * NeoPixel
-   * DHT11
-   * SDD1306
-   * SDCard
-   * OTA
-   * AP
-   * RGB Lamp
+* [[Installation|Micropython-Installation]]
+* [[Getting a MicroPython REPL prompt|MicroPython-REPL]]
+* [[The internal filesystem|MicroPython-Filesystem]]
+* [[Network - TCP sockets|MicroPython-Network]]
+* [[GPIO Pins|MicroPython-GPIO]]
+* [[Examples|MicroPython-Examples]]
+   * [[LED|MicroPython-LED]]
+   * [[Button|MicroPython-Button]]
+   * [[NeoPixel|MicroPython-NeoPixel]]
+   * [[DHT11|MicroPython-DHT11]]
+   * [[SDD1306|MicroPython-SDD1306]]
+   * [[SDCard|MicroPython-SDCard]]
+   * [[OTA|MicroPython-OTA]]
+   * [[AP|MicroPython-AP]]
+   * [[RGB Lamp|MicroPython-RGB]]
 
