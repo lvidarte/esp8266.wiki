@@ -1,0 +1,12 @@
+[MicroPython](https://micropython.org/) is a lean and efficient implementation of the [Python 3 Programming Language](https://www.python.org/) that includes a small subset of the Python standard library and is optimized to run on microcontrollers and in constrained environments.
+
+MicroPython aims to implement the Python 3.4 standard, and most of the features of MicroPython are identical to those described by the documentation at [docs.python.org](https://docs.python.org/3/).
+
+* Site: [https://micropython.org/](https://micropython.org/)
+* Micropython on the ESP8266 Video by Damien George [https://youtu.be/EZyrDQYlbns](https://youtu.be/EZyrDQYlbns)
+* Documentation: [http://docs.micropython.org/en/latest/esp8266/](http://docs.micropython.org/en/latest/esp8266/)
+* Micropython v1.8.2 contents: [http://docs.micropython.org/en/v1.8.2/esp8266/esp8266_contents.html](http://docs.micropython.org/en/v1.8.2/esp8266/esp8266_contents.html)
+* Github: [https://github.com/micropython/micropython](https://github.com/micropython/micropython)
+* Kickstarter Updates: [https://www.kickstarter.com/projects/214379695/micropython-on-the-esp8266-beautifully-easy-iot/updates](https://www.kickstarter.com/projects/214379695/micropython-on-the-esp8266-beautifully-easy-iot/updates)
+* Try micropython live!: [http://micropython.org/live/](http://micropython.org/live/)
+* Microcontrollers with micropython: [https://www.pycom.io/](https://www.pycom.io/)
