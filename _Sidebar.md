@@ -6,7 +6,7 @@
   * [[The internal filesystem|MicroPython:-Filesystem]]
   * [[Network - Basics|MicroPython:-Network-Basics]]
   * [[Network - TCP sockets|Micropython:-Network-TCP-Sockets]]
-  * [[GPIO Pins|MicroPython:-GPIO]]
+  * [[GPIO Pins|MicroPython:-GPIO-Pins]]
   * [[Examples|MicroPython:-Examples]]
     * [[LED|MicroPython:-LED]]
     * [[Button|MicroPython:-Button]]
