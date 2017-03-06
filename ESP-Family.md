@@ -1,3 +1,5 @@
+# Modules
+
 ### ESP-01 (14.3 x 24.8 mm)
 
 <img src="imgs/esp/01-01.jpg" />
@@ -82,15 +84,17 @@
 <img src="imgs/esp/12f-02.png" />
 <img src="imgs/esp/12f-03.png" />
 
-### NodeMCU Amica
+# DevKits
+
+### NodeMCU Amica (25 x 48mm)
 
 <img src="imgs/esp/nodemcu-01.png" />
 <img src="imgs/esp/nodemcu-02.png" />
 <img src="imgs/esp/nodemcu-03.png" />
 
-### WeMos D1 mini
+### WeMos D1 mini (32 x 25mm)
 
 <img src="imgs/esp/d1-01.png" />
 <img src="imgs/esp/d1-02.png" />
 
-### Wemos D1 mini: A first look at this ESP8266 based board (video)
+[YouTube: Wemos D1 mini - A first look at this ESP8266 based board](https://youtu.be/AuFXuEYd1Yk)
