@@ -84,8 +84,13 @@
 
 ### NodeMCU Amica
 
+<img src="imgs/esp/nodemcu-01.png" />
+<img src="imgs/esp/nodemcu-02.png" />
+<img src="imgs/esp/nodemcu-03.png" />
 
 ### WeMos D1 mini
 
+<img src="imgs/esp/d1-01.png" />
+<img src="imgs/esp/d1-02.png" />
 
 ### Wemos D1 mini: A first look at this ESP8266 based board (video)
