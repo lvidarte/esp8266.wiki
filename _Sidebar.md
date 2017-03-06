@@ -1,6 +1,6 @@
 * [[Home]]
 * [[ESP8266 Family|ESP8266-Family]]
-* [[MicroPython|MicroPython-Home]]
+* [[MicroPython|MicroPython]]
   * [[Installation|Micropython-Installation]]
   * [[Getting a MicroPython REPL prompt|MicroPython-REPL]]
   * [[The internal filesystem|MicroPython-Filesystem]]
