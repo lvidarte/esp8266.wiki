@@ -5,7 +5,7 @@
   * [[Getting a MicroPython REPL prompt|MicroPython:-REPL]]
   * [[The internal filesystem|MicroPython:-Filesystem]]
   * [[Network - Basics|MicroPython:-Network-Basics]]
-  * [[Network - TCP sockets|Micropython:-Network-Sockets]]
+  * [[Network - TCP sockets|Micropython:-Network-TCP-Sockets]]
   * [[GPIO Pins|MicroPython:-GPIO]]
   * [[Examples|MicroPython:-Examples]]
     * [[LED|MicroPython:-LED]]
