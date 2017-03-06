@@ -1,8 +1,8 @@
-### 1.1 Download the firmware
+### Download the firmware
 
     $ curl -O -J http://micropython.org/resources/firmware/esp8266-20170108-v1.8.7.bin
 
-### 1.2. Firmware install
+### Firmware install
 
     $ pip install esptool
 
