@@ -93,4 +93,4 @@
 <img src="imgs/esp/d1-01.png" />
 <img src="imgs/esp/d1-02.png" />
 
-### Wemos D1 mini: A first look at this ESP8266 based board (video)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AuFXuEYd1Yk" frameborder="0" allowfullscreen></iframe>
