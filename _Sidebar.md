@@ -10,7 +10,7 @@
   * [[Examples|MicroPython:-Examples]]
     * [[LED|MicroPython:-LED]]
     * [[Button|MicroPython:-Button]]
-    * [[NeoPixel|MicroPython:-NeoPixels]]
+    * [[NeoPixels|MicroPython:-NeoPixels]]
     * [[DHT11|MicroPython:-DHT11]]
     * [[SDD1306|MicroPython:-SDD1306]]
     * [[SDCard|MicroPython:-SDCard]]
