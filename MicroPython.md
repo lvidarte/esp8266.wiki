@@ -26,7 +26,7 @@ MicroPython aims to implement the Python 3.4 standard, and most of the features 
 * [[Examples|MicroPython:-Examples]]
   * [[LED|MicroPython:-LED]]
   * [[Button|MicroPython:-Button]]
-  * [[NeoPixel|MicroPython:-NeoPixel]]
+  * [[NeoPixels|MicroPython:-NeoPixels]]
   * [[DHT11|MicroPython:-DHT11]]
   * [[SDD1306|MicroPython:-SDD1306]]
   * [[SDCard|MicroPython:-SDCard]]
