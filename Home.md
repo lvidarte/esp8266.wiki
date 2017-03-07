@@ -22,7 +22,7 @@ The chip first came to the attention of western makers in August 2014 with the E
 
 http://pensamiento-logico.rhcloud.com/esp8266-vs-arduino/
 
-## IoT Wi-Fi Modules Comparison Table
+## Comparison Table
 
 [[/imgs/esp/comparison.png]]
 
