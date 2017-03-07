@@ -23,7 +23,7 @@ Here you can view the documentation for the latest development version (out of t
 
 ## TOC
 
-* [[Installation|CPP:-Installation]]]
+* [[Installation|CPP:-Installation]]
 * [[Examples|CPP:-Examples]]
   * [[LED|CPP:-LED]]
   * [[Button|CPP:-Button]]
