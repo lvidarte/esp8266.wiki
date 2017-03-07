@@ -70,6 +70,8 @@ Follow the on-screen instructions and prompts. To make any changes active, you w
 
 To use WebREPL connect your computer to the ESP8266’s access point (ssid: MicroPython-xxxxxx, pass: micropythoN).
 
+[[imgs/webrepl.png]]
+
 ### Using the REPL
 
 Once you have a prompt you can start experimenting! Anything you type at the prompt will be executed after you press the Enter key. MicroPython will run the code that you enter and print the result (if there is one). If there is an error with the text that you enter then an error message is printed.
