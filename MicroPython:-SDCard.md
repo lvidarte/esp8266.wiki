@@ -1,6 +1,6 @@
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/sdcard/sdcard.png]]
 
-Ref: [Adafruit - Connect the ESP8266 to the microSD card](https://learn.adafruit.com/micropython-hardware-sd-cards/esp8266)
+Ref: [Adafruit - MicroPython Hardware: SD Cards](https://learn.adafruit.com/micropython-hardware-sd-cards/esp8266)
 
 Download the [sdcard.py](https://github.com/micropython/micropython/blob/master/drivers/sdcard/sdcard.py) module. Next use a tool like [ampy](https://github.com/adafruit/ampy) to copy the sdcard.py file to the root of the board's filesystem:
 
