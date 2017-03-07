@@ -3,7 +3,8 @@
     from machine import Pin
     from time import sleep
 
-    led = Pin(16, Pin.OUT)  # 16 is the internal LED for NodeMCU
+    # GPIO16 (D0) is the internal LED for NodeMCU
+    led = Pin(16, Pin.OUT)
 
     # The internal LED turn on when the pin is LOW
     while True:
