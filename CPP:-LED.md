@@ -1,10 +1,10 @@
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/led/led.png]]
 
-## Download the project
+### Download the project
 
 Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led)
 
-## Code
+### Code
 
     #include <Arduino.h>
 
