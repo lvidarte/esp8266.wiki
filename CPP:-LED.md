@@ -17,4 +17,4 @@
       delay(1000);
     }
 
-Checkout this PlatformIO Project code at https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led
+Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led)
