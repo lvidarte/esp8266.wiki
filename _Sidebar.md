@@ -18,3 +18,4 @@
     * [[AP|MicroPython:-AP]]
     * [[RGB Lamp|MicroPython:-RGB-Lamp]]
 * [[C++|C]]
+  * [[Installation|C:-Installation]]
