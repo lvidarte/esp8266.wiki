@@ -11,6 +11,8 @@ Install the following libraries
 * https://github.com/adafruit/DHT-sensor-library
 * https://github.com/adafruit/Adafruit_Sensor
 
+<!-- -->
+
     $ platformio lib install \
       https://github.com/adafruit/DHT-sensor-library.git
 
