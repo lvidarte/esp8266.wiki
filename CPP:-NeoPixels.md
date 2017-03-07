@@ -49,4 +49,4 @@ We need the [Neopixel Adafruit library](https://github.com/adafruit/Adafruit_Neo
       }
     }
 
-Checkout this PlatformIO Project code at https://github.com/lvidarte/esp8266/tree/master/examples/neopixels/src/c%2B%2B/neopixels
+Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/neopixels/src/c%2B%2B/neopixels)
