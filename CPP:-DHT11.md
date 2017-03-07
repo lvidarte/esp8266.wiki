@@ -1,12 +1,15 @@
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/dht11/dht11.png]]
 
+### Download the project
 
-We need the following libraries
+Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/dht11/src/c%2B%2B/dht11).
+
+### Libs installation
+
+Install the following libraries
 
 * https://github.com/adafruit/DHT-sensor-library
 * https://github.com/adafruit/Adafruit_Sensor
-
-Libs installation
 
     $ platformio lib install \
       https://github.com/adafruit/DHT-sensor-library.git
@@ -16,7 +19,7 @@ Libs installation
     $ platformio lib install \
       https://github.com/adafruit/Adafruit_Sensor.git
 
-Then checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/dht11/src/c%2B%2B/dht11) and compile.
+### Compilation
 
 But... error on compiling
 
