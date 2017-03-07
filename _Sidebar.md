@@ -1,6 +1,6 @@
 * [[Home]]
 * [[ESP8266 Family|ESP8266-Family]]
-* [[MicroPython|MicroPython]]
+* [[MicroPython]]
   * [[Installation|Micropython:-Installation]]
   * [[Getting a MicroPython REPL prompt|MicroPython:-REPL]]
   * [[The internal filesystem|MicroPython:-Filesystem]]
@@ -17,3 +17,4 @@
     * [[OTA|MicroPython:-OTA]]
     * [[AP|MicroPython:-AP]]
     * [[RGB Lamp|MicroPython:-RGB-Lamp]]
+* [[C++]]
