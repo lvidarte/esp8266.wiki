@@ -17,4 +17,4 @@
     * [[OTA|MicroPython:-OTA]]
     * [[AP|MicroPython:-AP]]
     * [[RGB Lamp|MicroPython:-RGB-Lamp]]
-* [[C++|C++]]
+* [[C++|C]]
