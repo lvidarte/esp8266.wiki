@@ -16,3 +16,5 @@
       digitalWrite(D0, LOW);
       delay(1000);
     }
+
+Checkout the PlatformIO Project code at https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led
