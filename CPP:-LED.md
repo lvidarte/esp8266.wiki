@@ -1,5 +1,11 @@
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/led/led.png]]
 
+### Download the project
+
+Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led)
+
+### Code
+
     #include <Arduino.h>
 
     // D0 - Internal LED (GPIO16)
@@ -11,10 +17,13 @@
 
     void loop ()
     {
+      // The internal LED turn on when the pin is LOW
       digitalWrite(D0, HIGH);
       delay(1000);
       digitalWrite(D0, LOW);
       delay(1000);
     }
 
-Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led)
+[[imgs/nodemcu_led.gif]]
+
+[Here](https://github.com/nodemcu/nodemcu-devkit-v1.0/issues/16#issuecomment-244625860) is the reason why the built in led turn on when Pin 16 is Low :)
