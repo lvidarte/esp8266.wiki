@@ -1,4 +1,4 @@
-The SDD1306 is an Oled Display, in this case, 128 x 64 pixels.
+The SDD1306 is a driver for Oled Displays.
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/sdd1306/sdd1306.png]]
 
