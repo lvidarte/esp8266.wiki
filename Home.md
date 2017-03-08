@@ -1,6 +1,6 @@
 # Welcome to the esp8266 workshop!
 
-This is a workshop about the NodeMCU development kit, wich uses the ESP12E module, wich (finally) use the ESP8266 micro controller. So let's start :)
+This is a workshop about the [[NodeMCU]] development kit, wich uses the [[ESP12E]] module, wich (finally) use the ESP8266 microcontroller. So let's start :)
 
 ### The ESP8266
 
