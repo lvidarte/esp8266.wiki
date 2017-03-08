@@ -34,3 +34,4 @@ Here you can view the documentation for the latest development version (out of t
   * [[OTA|CPP:-OTA]]
   * [[AP|CPP:-AP]]
   * [[RGB Lamp|CPP:-RGB-Lamp]]
+  * [[SG90|CPP:-Servo sg90]]
