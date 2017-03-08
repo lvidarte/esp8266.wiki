@@ -14,7 +14,7 @@
 ### ESP-02 
 
 * Dimensions: 14.2 x 14.2 mm
-* Antena: U-FL connector
+* U-FL connector
 * GPIO0/2/5
 
 <img src="imgs/esp/02-01.jpg" />
@@ -24,7 +24,7 @@
 ### ESP-03
 
 * Dimensions: 17.4mm x 12.2mm
-* Antena: Ceramic
+* Ceramic antenna
 * GPIO0/2/12/13/14/15/16
 * Very common module
 
@@ -45,7 +45,7 @@
 ### ESP-05
 
 * Dimensions: 14.2 x 14.2 mm
-* Antena: U-FL connector
+* U-FL connector
 * No GPIO
 
 <img src="imgs/esp/05-01.jpg" />
