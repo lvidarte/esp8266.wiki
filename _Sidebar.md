@@ -1,7 +1,7 @@
 * [[Home]]
 * [[ESP8266 Family|ESP8266-Family]]
-* [[ESP12E]]
 * [[NodeMCU]]
+* [[ESP12E]]
 * [[MicroPython]]
   * [[Installation|Micropython:-Installation]]
   * [[Getting a MicroPython REPL prompt|MicroPython:-REPL]]
