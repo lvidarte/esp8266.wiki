@@ -23,6 +23,7 @@ We need the [Neopixel Adafruit library](https://github.com/adafruit/Adafruit_Neo
 
 ### Code
 
+    #include <Arduino.h>
     #include <Adafruit_NeoPixel.h>
 
     #define NUM_PIXELS 10
