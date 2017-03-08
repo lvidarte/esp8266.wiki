@@ -2,7 +2,7 @@
 
 ### Download the project
 
-Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/led/src/c%2B%2B/led)
+Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/sg90/src/c%2B%2B/sg90)
 
 ### Code
 
