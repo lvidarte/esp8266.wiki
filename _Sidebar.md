@@ -17,6 +17,7 @@
     * [[OTA|MicroPython:-OTA]]
     * [[AP|MicroPython:-AP]]
     * [[RGB Lamp|MicroPython:-RGB-Lamp]]
+    * [[SG90|MicroPython:-Servo sg90]]
 * [[C++|CPP]]
   * [[Installation|CPP:-Installation]]
   * [[Examples|CPP:-Examples]]
@@ -29,3 +30,4 @@
     * [[OTA|CPP:-OTA]]
     * [[AP|CPP:-AP]]
     * [[RGB Lamp|CPP:-RGB-Lamp]]
+    * [[SG90|CPP:-Servo sg90]]
