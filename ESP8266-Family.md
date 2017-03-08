@@ -11,79 +11,141 @@
 <img src="imgs/esp/01-02.jpg" />
 <img src="imgs/esp/01-03.jpg" />
 
-### ESP-02 (14.2 x 14.2 mm)
+### ESP-02 
+
+* Dimensions: 14.2 x 14.2 mm
+* Antena: U-FL connector
+* GPIO0/2/5
 
 <img src="imgs/esp/02-01.jpg" />
 <img src="imgs/esp/02-02.jpg" />
 <img src="imgs/esp/02-03.jpg" />
 
-### ESP-03 (17.4 x 12.2 mm)
+### ESP-03
+
+* Dimensions: 17.4mm x 12.2mm
+* Antena: Ceramic
+* GPIO0/2/12/13/14/15/16
+* Very common module
 
 <img src="imgs/esp/03-01.jpg" />
 <img src="imgs/esp/03-02.jpg" />
 <img src="imgs/esp/03-03.jpg" />
 
-### ESP-04 (14.7 x 12.1 mm)
+### ESP-04
+
+* Dimensions: 14.7 x 12.1 mm
+* No antenna
+* GPIO0/2/12/13/14/15/16
 
 <img src="imgs/esp/04-01.jpg" />
 <img src="imgs/esp/04-02.jpg" />
 <img src="imgs/esp/04-03.jpg" />
 
-### ESP-05 (14.2 x 14.2 mm)
+### ESP-05
+
+* Dimensions: 14.2 x 14.2 mm
+* Antena: U-FL connector
+* No GPIO
 
 <img src="imgs/esp/05-01.jpg" />
 <img src="imgs/esp/05-02.jpg" />
 <img src="imgs/esp/05-03.jpg" />
 
-### ESP-06 (16.3 x 13.1 mm)
+### ESP-06
+
+* Dimensions: 16.3 x 13.1 mm
+* No antena
+* GPIO0/2/12/13/14/15/16
+* Metal shield claims FCC
 
 <img src="imgs/esp/06-01.jpg" />
 <img src="imgs/esp/06-02.jpg" />
 <img src="imgs/esp/06-03.jpg" />
 
-### ESP-07 (22 x 16mm)
+### ESP-07
+
+* Dimensions: 22mm x 16mm
+* Ceramic Antenna & U-FL connector
+* GPIO0/2/4/5/12/13/14/15/16
+* Metal shield claims FCC
 
 <img src="imgs/esp/07-01.jpg" />
 <img src="imgs/esp/07-02.jpg" />
 <img src="imgs/esp/07-03.jpg" />
 
-### ESP-08 (17 x 16 mm)
+### ESP-08
+
+* Dimensions: 17mm x 16mm
+* No antenna
+* GPIO0/2/12/13/14/15/16
+* Metal shield claims FCC
 
 <img src="imgs/esp/08-01.jpg" />
 <img src="imgs/esp/08-02.jpg" />
 <img src="imgs/esp/08-03.jpg" />
 
-### ESP-09 (10 x 10 mm)
+### ESP-09
+
+* Dimensions: 10mm x 10mm
+* No antenna
+* GPIO0/2/12/13/14/1
 
 <img src="imgs/esp/09-01.jpg" />
 <img src="imgs/esp/09-02.jpg" />
 <img src="imgs/esp/09-03.jpg" />
 
-### ESP-10 (14.2 x 10 mm)
+### ESP-10
+
+* Dimensions: 14.2mm x 10mm
+* No antenna
+* No GPIO
 
 <img src="imgs/esp/10-01.jpg" />
 <img src="imgs/esp/10-02.jpg" />
 <img src="imgs/esp/10-03.jpg" />
 
-### ESP-11 (17.3 x 12.1 mm)
+### ESP-11
+
+* Dimensions: 19.3mm x 13mm
+* Ceramic antenna
+* GPIO0/1
 
 <img src="imgs/esp/11-01.jpg" />
 <img src="imgs/esp/11-02.jpg" />
 <img src="imgs/esp/11-03.jpg" />
 
-### ESP-12 (24 x 16 mm)
+### ESP-12
+
+* Dimensions: 24mm x 16mm
+* PCB antenna
+* ADC + GPIO0/2/4/5/12/13/14/15/16
+* Very common module
+* Metal shield claims FCC
 
 <img src="imgs/esp/12-01.png" />
 <img src="imgs/esp/12-02.png" />
 <img src="imgs/esp/12-03.png" />
 
-### ESP-12E (24 x 16 mm)
+### ESP-12E
+
+* Dimensions: 24mm x 16mm
+* PCB antenna
+* ADC + GPIO0/2/4/5/12/13/14/15/16
+* Very common module
+* Metal shield claims FCC
 
 <img src="imgs/esp/12e-01.png" />
 <img src="imgs/esp/12e-02.png" />
 <img src="imgs/esp/12e-03.png" />
 
 ### ESP-12F (24 x 16 mm)
+
+* Dimensions: 24mm x 16mm
+* PCB antenna
+* ADC + GPIO0/2/4/5/12/13/14/15/16
+* Very common module
+* Metal shield claims FCC
 
 <img src="imgs/esp/12f-01.png" />
 <img src="imgs/esp/12f-02.png" />
