@@ -1,6 +1,11 @@
 # Modules
 
-### ESP-01 (14.3 x 24.8 mm)
+### ESP-01
+
+* Dimensions 14.3 x 24.8 mm
+* PCB antenna
+* GPIO0/2/12
+* Very common module
 
 <img src="imgs/esp/01-01.jpg" />
 <img src="imgs/esp/01-02.jpg" />
