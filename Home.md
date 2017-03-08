@@ -1,5 +1,9 @@
 # Welcome to the esp8266 workshop!
 
+This is a workshop about the NodeMCU development kit, wich uses the ESP12E module, wich (finally) use the ESP8266 micro controller. So let's start :)
+
+### The ESP8266
+
 The ESP8266 is a low-cost Wi-Fi chip with full TCP/IP stack and MCU (Micro Controller Unit) capability produced by Shanghai-based Chinese manufacturer, [Espressif Systems](https://espressif.com/).
 
 <div align="center">[[/imgs/esp/esp8266ex.jpg]]</div>
