@@ -13,3 +13,5 @@ Then we can see where the limits of its movement are:
 
     servo.duty(30)
     servo.duty(122)
+
+Ref: http://micropython-on-esp8266-workshop.readthedocs.io/en/latest/basics.html#servomechanisms
