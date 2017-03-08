@@ -2,7 +2,11 @@ NeoPixels, also known as WS2812 LEDs, are full-colour LEDs that are connected in
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/neopixels/neopixels.png]]
 
-## PlatformIO lib installation
+### Download the project
+
+Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/neopixels/src/c%2B%2B/neopixels)
+
+### PlatformIO lib installation
 
 We need the [Neopixel Adafruit library](https://github.com/adafruit/Adafruit_NeoPixel), but it is easy with PlatformIO from command line:
 
@@ -17,7 +21,7 @@ We need the [Neopixel Adafruit library](https://github.com/adafruit/Adafruit_Neo
     Unpacking objects: 100% (23/23), done.
     Checking connectivity... done.
 
-## Code
+### Code
 
     #include <Adafruit_NeoPixel.h>
 
@@ -48,5 +52,3 @@ We need the [Neopixel Adafruit library](https://github.com/adafruit/Adafruit_Neo
         delay(500);
       }
     }
-
-Checkout this PlatformIO project code [here](https://github.com/lvidarte/esp8266/tree/master/examples/neopixels/src/c%2B%2B/neopixels)
