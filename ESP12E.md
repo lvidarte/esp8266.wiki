@@ -1,0 +1,1 @@
+We will be use the NodeMCU development kit in this workshop, so we will be using the ESP12E module :)
