@@ -2,6 +2,8 @@ We will be use the NodeMCU development kit in this workshop, so we will be using
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/esp12e-pinout.jpg]]
 
+
+
 ### ESP8266 Bootloader Modes
 
 The bootloader can go into a number of modes depending on the state of GPIOs 0, 2 and 15. The two useful modes are the UART download mode (for flashing new firmware) and the flash startup mode (which boots from flash).
@@ -14,10 +16,14 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 
 CH_PD (or EN) Chip enable. Should be high for normal operation.
 
-### ESP12E + CP2102 (Programming Mode)
+### Wiring the ESP12E with external power and USB programmer (Programming Mode)
+
+[[imgs/ESP8266_12_wiring.png]]
+
+### Wirring the ESP12E with only a CP2102 (Programming Mode)
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/rgb-lamp-esp12e-programming.png]]
 
-### ESP12E + CP2102 (Normal Mode)
+### Wirring the ESP12E with only a CP2102 (Normal Mode)
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/rgb-lamp-esp12e-normal.png]]
