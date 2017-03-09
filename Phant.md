@@ -9,7 +9,13 @@ Phant is written in node.js and is very easy to install and launch a server inst
 Start the server:
 
     $ phant
+    phant http server running on port 8080
+    phant telnet server running on port 8081
 
 By default Phant stores the data in text files, so is not necessary to configure anything else!
 
-https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/example-sketch-posting-to-phant
+### Resources
+
+* [Documentation](http://phant.io/docs/)
+* [Github](https://github.com/sparkfun/phant)
+* [Example Sketch: Posting to Phant](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/example-sketch-posting-to-phant)
