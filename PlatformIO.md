@@ -12,7 +12,7 @@ Linux 32/64, Linux ARM (like Raspberry Pi, BeagleBone, CubieBoard).
 - Quick Start with [PlatformIO IDE](http://docs.platformio.org/page/ide/atom.html#quick-start) or [PlatformIO Core](http://docs.platformio.org/page/core.html)
 - [Advanced using](http://docs.platformio.org/page/platforms/espressif.html) -
   custom settings, uploading to SPIFFS, Over-the-Air (OTA) or using stage version
-- [Getting started with PlatformIO and ESP8266 NodeMCU](https://www.losant.com/blog/getting-started-with-platformio-esp8266-nodemcu)
 - [Integration with Cloud and Standalone IDEs](http://docs.platformio.org/page/ide.html) -
   Cloud9, Codeanywhere, Eclipse Che (Codenvy), Atom, CLion, Eclipse, Emacs, NetBeans, Qt Creator, Sublime Text, VIM and Visual Studio
 - [Project Examples](http://docs.platformio.org/page/platforms/espressif.html#examples)
+- [Getting started with PlatformIO and ESP8266 NodeMCU](https://www.losant.com/blog/getting-started-with-platformio-esp8266-nodemcu)
