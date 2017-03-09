@@ -10,5 +10,6 @@ Start the server:
 
     $ phant
 
+By default Phant stores the data in text files, so is not necessary to configure anything else!
 
 https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/example-sketch-posting-to-phant
