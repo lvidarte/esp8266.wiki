@@ -1,5 +1,6 @@
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/button/button.png]]
 
+### Code
 
     from machine import Pin
     from time import sleep
@@ -24,3 +25,11 @@
             led.high()
 
         sleep(.1)
+
+### Pull Up resistor
+
+With a pull-up resistor, the input pin will read a high state when the button is not pressed. In other words, a small amount of current is flowing between VCC and the input pin (not to ground), thus the input pin reads close to VCC. When the button is pressed, it connects the input pin directly to ground. The current flows through the resistor to ground, thus the input pin reads a low state.
+
+<img src="https://cdn.sparkfun.com/assets/6/f/b/c/7/511568b6ce395f1b40000000.jpg" width="300" />
+
+[Here](https://learn.sparkfun.com/tutorials/pull-up-resistors) is a good explanation about this circuit.
