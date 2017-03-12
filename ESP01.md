@@ -10,9 +10,8 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 | Flash Startup (Normal)           |   1    |   1    |    0    |
 | SD-Card Boot                     |   0    |   0    |    1    |
 
-CH_PD (or EN) Chip enable. Should be high for normal operation.
-
-GPIO15 is connected to GND on ESP01.
+> CH_PD (or EN) Chip enable. Should be high for normal operation.<br />
+> GPIO15 is connected to GND on ESP01.
 
 ### Wiring the ESP01 with only a CP2102 (Programming Mode)
 
