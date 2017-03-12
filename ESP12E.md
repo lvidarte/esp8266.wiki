@@ -8,7 +8,7 @@ We will be use the NodeMCU development kit in this workshop, so we will be using
 
 The bootloader can go into a number of modes depending on the state of GPIOs 0, 2 and 15. The two useful modes are the UART download mode (for flashing new firmware) and the flash startup mode (which boots from flash).
 
-| Mode                             | GPIO 0 | GPIO 2 | GPIO 15 |
+| Mode                             | GPIO0 | GPIO2 | GPIO15 |
 |----------------------------------|--------|--------|---------|
 | UART Download Mode (Programming) |   0    |   1    |    0    |
 | Flash Startup (Normal)           |   1    |   1    |    0    |
