@@ -16,3 +16,7 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 ### Wiring the ESP01 with only a CP2102 (Programming Mode)
 
 [[imgs/esp01-cp2102.jpg]]
+
+### ESP01 Models
+
+[[imgs/esp01-models.jpg]]
