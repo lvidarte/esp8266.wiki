@@ -23,7 +23,7 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 
 ### ESP01 Models
 
-There are two version of ESP01 module, the only difference is the size of the flash memory. There is a *blue module* with 512 Kb, and the *black module* with 1MB of flash:
+There are two version of ESP01 module, the only difference is the size of the flash memory. The *blue module* has 512 Kb, and the *black module* has 1MB of flash:
 
 [[imgs/esp01-models.jpg]]
 
