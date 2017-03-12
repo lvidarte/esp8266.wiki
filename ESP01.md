@@ -1,3 +1,5 @@
+[[imgs/esp01.png]]
+
 [[imgs/esp01-pinout.jpg]]
 
 ### ESP8266 Bootloader Modes
@@ -20,3 +22,5 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 ### ESP01 Models
 
 [[imgs/esp01-models.jpg]]
+
+[[imgs/esp01-models-flash.png]]
