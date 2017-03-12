@@ -1,4 +1,4 @@
-[[imgs/esp01.png]]
+[[imgs/esp01.jpg]]
 
 [[imgs/esp01-pinout.jpg]]
 
