@@ -1,5 +1,9 @@
 We will be use the NodeMCU development kit in this workshop, so we will be using the ESP12E module :)
 
+[[imgs/esp12e.png]]
+
+### ESP12E Pinout
+
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/esp12e-pinout.jpg]]
 
 ### ESP8266 Bootloader Modes
