@@ -1,3 +1,7 @@
+[[imgs/esp01.jpg]]
+
+### ESP01 Pinout
+
 [[imgs/esp01-pinout.jpg]]
 
 ### ESP8266 Bootloader Modes
@@ -19,4 +23,8 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 
 ### ESP01 Models
 
+There are two version of ESP01 module, the only difference is the size of the flash memory. The **blue module** has 512 Kb, and the **black module** has 1MB of flash:
+
 [[imgs/esp01-models.jpg]]
+
+[[imgs/esp01-models-flash.png]]
