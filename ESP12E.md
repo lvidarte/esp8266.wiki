@@ -2,6 +2,8 @@ We will be use the NodeMCU development kit in this workshop, so we will be using
 
 [[imgs/esp12e.png]]
 
+The [ESP12E](https://mintbox.in/media/esp-12e.pdf) has a ESP8266 core processor, with a module of 4MB of flash memory. Also it has 22 pins and a on board antenna. It also has a built-in LED.
+
 ### ESP12E Pinout
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/esp12e-pinout.jpg]]
