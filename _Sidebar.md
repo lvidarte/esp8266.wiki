@@ -23,7 +23,7 @@
     * [[SG90|MicroPython:-Servo sg90]]
 * [[C++|CPP]]
   * [[Installation|CPP:-Installation]]
-  * [[ESP8266 Arduino Core|CPP:-ESP8266-Arduino-Core]]
+  * [[ESP8266 Arduino core|CPP:-ESP8266-Arduino-core]]
   * [[Examples|CPP:-Examples]]
     * [[LED|CPP:-LED]]
     * [[Button|CPP:-Button]]
