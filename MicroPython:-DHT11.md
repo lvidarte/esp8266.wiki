@@ -53,6 +53,6 @@ See the full code [here](https://github.com/lvidarte/esp8266/blob/master/example
 
 ### Visualize the data
 
-You can [make graphs with Google Charts](http://phant.io/graphing/google/2014/07/07/graphing-data/), just open the `html/weather.html` example file changing the `phant_host` and `public_key` variables according to your settings. 
+You can [make graphs with Google Charts](http://phant.io/graphing/google/2014/07/07/graphing-data/), just open the [html/weather.html](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/html/weather.html) example file changing the `phant_host` and `public_key` variables according to your settings. 
 
 [[imgs/weather-graph.png]]
