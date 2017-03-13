@@ -2,7 +2,7 @@
 
 > Dimensions: 14.3 x 24.8 mm
 
-### ESP-01 Pinout
+### ESP01 Pinout
 
 [[imgs/esp01-pinout.jpg]]
 
