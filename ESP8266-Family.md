@@ -139,7 +139,7 @@
 <img src="imgs/esp/12e-02.png" />
 <img src="imgs/esp/12e-03.png" />
 
-### ESP-12F (24 x 16 mm)
+### ESP-12F
 
 * Dimensions: 24mm x 16mm
 * PCB antenna (new revision)
@@ -166,7 +166,7 @@ Check the full spec [[here|NodeMCU]].
 <img src="imgs/esp/nodemcu-02.png" />
 <img src="imgs/esp/nodemcu-03.png" />
 
-### WeMos D1 mini (32 x 25mm)
+### WeMos D1 mini
 
 * Dimensions 32 x 25 mm
 * Module: ESP-12F
