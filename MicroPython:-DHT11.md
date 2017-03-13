@@ -13,7 +13,7 @@ The DHT11 is a temperature and humidity sensor
     >>> d.humidity()
     16
 
-### Login the data with [[Phant]]
+### Logging the data with [[Phant]]
 
 Download the server
 
