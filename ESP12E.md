@@ -2,7 +2,7 @@ We will be use the NodeMCU development kit in this workshop, so we will be using
 
 [[imgs/esp12e.png]]
 
-The [ESP12E](https://mintbox.in/media/esp-12e.pdf) has a ESP8266 core processor, with a module of 4MB of flash memory. Also it has 22 pins and a on board antenna. It also has a built-in LED.
+The [ESP12E](https://mintbox.in/media/esp-12e.pdf) has a ESP8266 core processor, with a module of 4MB of flash memory. Also it has 22 pins and a on board antenna. It also has a built-in LED which is directly connected to the UART TX line. You can use the TX pin as GPIO1 to control the LED, but only if you don't use UART.
 
 ### ESP12E Pinout
 
