@@ -51,6 +51,8 @@ You can check the response code and reason as following
 
 See the full code [here](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/python/main.py)
 
+[[imgs/phant.png]]
+
 ### Visualize the data
 
 You can [make graphs with Google Charts](http://phant.io/graphing/google/2014/07/07/graphing-data/), just open the [html/weather.html](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/html/weather.html) example file changing the `phant_host` and `public_key` variables according to your settings. 
