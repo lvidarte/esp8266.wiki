@@ -1,0 +1,1 @@
+There is no C++ example :(, check the [[Python version|MicroPython:-RGB-Lamp]]
