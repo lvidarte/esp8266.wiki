@@ -31,7 +31,7 @@ Go to the browser and open the [[http://localhost:8080]], then click on Create a
 
 MicroPython has [urequest](https://github.com/micropython/micropython-lib/blob/master/urequests/urequests.py) which is very small port from the Python [Requests](http://docs.python-requests.org/en/master/) lib.
 
-According the Phant documentation the request to send data 
+According the [Phant documentation](http://phant.io/docs/input/http/) the curl to send data is: 
 
     $ curl -X POST 'http://PHANT_HOST/input/PUBLIC_KEY' \
            -H 'Phant-Private-Key: PRIVATE_KEY' \
@@ -49,6 +49,10 @@ You can check the response code and reason as following
 
     print(response.status_code, response.reason)
 
+See the full code [here](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/python/main.py)
+
 ### Visualize the data
 
 You can [make graphs with Google Charts](http://phant.io/graphing/google/2014/07/07/graphing-data/), just open the `html/weather.html` example file changing the 'phant_host` and `public_key` variables according to your settings. 
+
+[[imgs/weather-graph.png]]
