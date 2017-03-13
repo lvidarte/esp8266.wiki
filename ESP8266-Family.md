@@ -142,7 +142,7 @@
 ### ESP-12F (24 x 16 mm)
 
 * Dimensions: 24mm x 16mm
-* PCB antenna
+* PCB antenna (new revision)
 * ADC + GPIO0/2/4/5/12/13/14/15/16
 * Very common module
 * Metal shield claims FCC
@@ -150,6 +150,8 @@
 <img src="imgs/esp/12f-01.png" />
 <img src="imgs/esp/12f-02.png" />
 <img src="imgs/esp/12f-03.png" />
+
+The new revision antenna RF performance optimization, communication distance is increased by 30%-50% compared to ESP-12E!
 
 # DevKits
 
