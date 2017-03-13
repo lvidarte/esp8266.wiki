@@ -8,6 +8,7 @@ The SDK by Espressif is [bit difficult](https://github.com/esp8266/esp8266-wiki/
 ## TOC
 
 * [[Installation|CPP:-Installation]]
+* [[ESP8266 Arduino core|CPP:-ESP8266-Arduino-core]]
 * [[Examples|CPP:-Examples]]
   * [[LED|CPP:-LED]]
   * [[Button|CPP:-Button]]
