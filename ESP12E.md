@@ -28,6 +28,6 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/rgb-lamp-esp12e-programming.png]]
 
-### Wirring the ESP12E with only a CP2102 (Normal Mode)
+### Wirring the ESP-12E with only a CP2102 (Normal Mode)
 
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/rgb-lamp/rgb-lamp-esp12e-normal.png]]
