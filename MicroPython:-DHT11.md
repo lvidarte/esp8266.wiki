@@ -35,18 +35,19 @@ According the Phant documentation the request to send data
 
     $ curl -X POST 'http://PHANT_HOST/input/PUBLIC_KEY' \
            -H 'Phant-Private-Key: PRIVATE_KEY' \
-           -d 'temperature=91.4&humidity=86%25'
+           -d 'temperature=24.1&humidity=40.2'
 
 So to get this with urequest you have to do the following
 
     import urequests
 
-    url = 'http://%s/input/%s' % (PHANT_HOST, PUBLIC_KEY)
-    data = 'temperature=%d&humidity=%d' % (temperature, humidity)
+    url = 'http://%s/input/%s?temperature=24.1&humidity=40.2' % (PHANT_HOST, PUBLIC_KEY)
     headers = {'Phant-Private-Key': PRIVATE_KEY}
-    response = urequests.post(url, data=data, headers=headers)
+    response = urequests.post(url, headers=headers)
 
-    print(url, response.status_code, response.reason)
+You can check the response code and reason as following
+
+    print(response.status_code, response.reason)
 
 ### Visualize the data
 
