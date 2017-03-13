@@ -157,6 +157,8 @@ The new revision antenna RF performance optimization, communication distance is 
 
 ### NodeMCU Amica (25 x 48mm)
 
+Check the full spec [[here|NodeMCU]].
+
 <img src="imgs/esp/nodemcu-01.png" />
 <img src="imgs/esp/nodemcu-02.png" />
 <img src="imgs/esp/nodemcu-03.png" />
