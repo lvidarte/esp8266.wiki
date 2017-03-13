@@ -158,7 +158,7 @@ The new revision antenna RF performance optimization, communication distance is 
 ### NodeMCU Amica
 
 * Dimensions 25 x 48 mm
-* Module: [[ESP12E]]
+* Module: [[ESP-12E|ESP12E]]
 
 Check the full spec [[here|NodeMCU]].
 
@@ -169,7 +169,7 @@ Check the full spec [[here|NodeMCU]].
 ### WeMos D1 mini (32 x 25mm)
 
 * Dimensions 32 x 25 mm
-* Module: ESP12F
+* Module: ESP-12F
 
 <img src="imgs/esp/d1-01.png" />
 <img src="imgs/esp/d1-02.png" />
