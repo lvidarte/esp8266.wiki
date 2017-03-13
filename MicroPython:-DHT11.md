@@ -33,9 +33,9 @@ MicroPython has [urequest](https://github.com/micropython/micropython-lib/blob/m
 
 According the Phant documentation the request to send data 
 
-curl -X POST 'http://PHANT_HOST/input/PUBLIC_KEY' \
-  -H 'Phant-Private-Key: PRIVATE_KEY' \
-  -d 'temperature=91.4&humidity=86%25'
+    $ curl -X POST 'http://PHANT_HOST/input/PUBLIC_KEY' \
+           -H 'Phant-Private-Key: PRIVATE_KEY' \
+           -d 'temperature=91.4&humidity=86%25'
 
 So to get this with urequest you have to do the following
 
