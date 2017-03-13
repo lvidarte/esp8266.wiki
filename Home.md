@@ -10,7 +10,7 @@ The ESP8266 is a low-cost Wi-Fi chip with full TCP/IP stack and MCU (Micro Contr
 
 ### Features
 
-* Dimensions: 5 x 5mm package
+* Dimensions: 5 x 5 mm package
 * 32-bit RISC CPU: Tensilica Xtensa LX106 running at 80 MHz (default) or 160 MHz
 * 64 KiB of instruction RAM, 96 KiB of data RAM
 * External QSPI flash - 512 KiB to 4 MiB
