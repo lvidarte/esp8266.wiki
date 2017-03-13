@@ -2,6 +2,8 @@ NodeMCU is an open source IoT platform based on the [[ESP12E]] module. The versi
 
 [[imgs/nodemcu-amica.jpg]]
 
+> Dimensions: 25 x 48 mm
+
 The term "NodeMCU" by default refers to the firmware rather than the dev kits. The firmware uses the Lua scripting language.
 
 ### NodeMCU pinout
