@@ -2,7 +2,7 @@
 
 > Dimensions: 14.3 x 24.8 mm
 
-### ESP01 Pinout
+### ESP-01 Pinout
 
 [[imgs/esp01-pinout.jpg]]
 
@@ -17,15 +17,15 @@ The bootloader can go into a number of modes depending on the state of GPIOs 0, 
 | SD-Card Boot                     |   0    |   0    |    1    |
 
 > CH_PD (or EN) Chip enable. Should be high for normal operation.<br />
-> GPIO15 is connected to GND on ESP01.
+> GPIO15 is connected to GND on ESP-01.
 
-### Wiring the ESP01 with only a CP2102 (Programming Mode)
+### Wiring the ESP-01 with only a CP2102 (Programming Mode)
 
 [[imgs/esp01-cp2102.jpg]]
 
-### ESP01 Models
+### ESP-01 Models
 
-There are two version of ESP01 module, the only difference is the size of the flash memory. The **blue module** has 512 Kb, and the **black module** has 1MB of flash:
+There are two version of ESP-01 module, the only difference is the size of the flash memory. The **blue module** has 512 Kb, and the **black module** has 1MB of flash:
 
 [[imgs/esp01-models.jpg]]
 
