@@ -48,7 +48,7 @@ To set a random color you can use the `getrandbits()` function
 
 ### Demo
 
-Go to the [examples/neopixels/src/python](https://github.com/lvidarte/esp8266/blob/master/examples/neopixel/src/python/) folder and upload the `main.py` with ampy:
+Go to the [examples/neopixels/src/python](https://github.com/lvidarte/esp8266/blob/master/examples/neopixels/src/python/) folder and upload the `main.py` with ampy:
 
     $ bin/ampy --port /dev/ttyUSB0 put main.py
 
