@@ -52,7 +52,7 @@ Go to the [examples/neopixels/src/python](https://github.com/lvidarte/esp8266/bl
 
     $ bin/ampy --port /dev/ttyUSB0 put main.py
 
-Then go to the python shell, reboot MicroPython with `Ctrl-D` (to load the `main.py` file) and run the function `demo(pin, n)`, where `n` is the length of pixels in the neopixels array. 
+Then go to the python shell, reboot MicroPython with `Ctrl-D` (to load the `main.py` file) and run the function `demo(pin, n)`, where `pin` is the GPIO number and `n` is the length of pixels in the neopixels array. 
 
     $ bin/shell
     [Ctrl-D]
