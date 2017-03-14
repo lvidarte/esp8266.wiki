@@ -33,3 +33,13 @@ With a pull-up resistor, the input pin will read a high state when the button is
 <img src="https://cdn.sparkfun.com/assets/6/f/b/c/7/511568b6ce395f1b40000000.jpg" width="300" />
 
 [Here](https://learn.sparkfun.com/tutorials/pull-up-resistors) is a good explanation about this circuit.
+
+### Toggle a LED
+
+    def led_toggle():
+        led.value(not led.value())
+
+    while True:
+        if not button.value():
+            led_toggle()
+            time.sleep(.5)
