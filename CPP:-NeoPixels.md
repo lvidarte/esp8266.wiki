@@ -2,6 +2,8 @@
 
 NeoPixels, also known as [WS2812b](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf) LEDs, are full-colour LEDs that are connected in serial, are individually addressable, and can have their red, green and blue components set between 0 and 255. They require precise timing to control them and there is a special neopixel module to do just this.
 
+### Schematic 
+
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/neopixels/neopixels.png]]
 
 ### Download the project
