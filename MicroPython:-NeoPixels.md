@@ -49,3 +49,8 @@ To set a random color you can use the getrandbits() function
 The following demo function makes a fancy show on the LEDs:
 
 [https://github.com/lvidarte/esp8266/blob/master/examples/neopixel/src/python/main.py](https://github.com/lvidarte/esp8266/blob/master/examples/neopixel/src/python/main.py)
+
+### Resources
+
+* [Video showing NeoPixels with MicroPython](https://youtu.be/_voIwFB4mu0)
+* [Adafruit - The magic of NeoPixels](https://learn.adafruit.com/adafruit-neopixel-uberguide/overview)
