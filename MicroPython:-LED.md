@@ -16,3 +16,8 @@
 [[imgs/nodemcu_led.gif]]
 
 [Here](https://github.com/nodemcu/nodemcu-devkit-v1.0/issues/16#issuecomment-244625860) is the reason why the built in led turn on when Pin 16 is Low :)
+
+### Toggle a LED
+
+    def led_toggle():
+        led.value(not led.value())
