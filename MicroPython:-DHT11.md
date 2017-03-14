@@ -59,7 +59,27 @@ See the full code [here](https://github.com/lvidarte/esp8266/blob/master/example
 
 Go to the [examples/dht11/src/python](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/python) folder and update the `boot.py` file with your WiFi essid and password, and the `main.py` file with the Phant host and keys. Then upload the files with the [ampy](https://github.com/adafruit/ampy) tool, using the script:
 
-    $ ./bin/put.sh
+    $ bin/put.sh
+
+Then open the Python shell, reboot MicroPython (to load the files) and run the following
+
+    $ bin/shell
+    [Ctrl-D]
+
+    ...
+
+    >>> data = read_sensor()
+    >>> phant_log(data)
+
+There is a function `run()` to do this endless
+
+    while True:
+        data = read_sensor()
+        print("Sending data", data)
+        phant_log(data)
+        time.sleep(60)
+
+### Phant interface
 
 [[imgs/phant.png]]
 
