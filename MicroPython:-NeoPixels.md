@@ -46,9 +46,17 @@ To set a random color you can use the `getrandbits()` function
     ... 
     >>> np.write()
 
-The following demo function makes a fancy show on the LEDs:
+### Demo
 
-[https://github.com/lvidarte/esp8266/blob/master/examples/neopixel/src/python/main.py](https://github.com/lvidarte/esp8266/blob/master/examples/neopixel/src/python/main.py)
+Go to the [examples/neopixels/src/python](https://github.com/lvidarte/esp8266/blob/master/examples/neopixel/src/python/) folder and upload the `main.py` with ampy:
+
+    $ bin/ampy --port /dev/ttyUSB0 put main.py
+
+Then go to the python shell, create the NeoPixel object and type `demo(pin, n)`, where `n` is the length of pixels in the neopixels array. 
+
+    $ bin/shell
+
+    >>> demo(pin=14, n=8)
 
 ### Resources
 
