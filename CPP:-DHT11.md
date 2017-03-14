@@ -1,3 +1,9 @@
+The [DHT11](https://cdn-learn.adafruit.com/downloads/pdf/dht.pdf) is a temperature and humidity sensor.
+
+[[imgs/dht11.jpg]]
+
+### Schematic
+
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/dht11/dht11.png]]
 
 ### Download the project
