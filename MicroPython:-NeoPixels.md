@@ -52,10 +52,16 @@ Go to the [examples/neopixels/src/python](https://github.com/lvidarte/esp8266/bl
 
     $ bin/ampy --port /dev/ttyUSB0 put main.py
 
-Then go to the python shell, reboot MicroPython with `Ctrl-D` (to load the main file) and run the function `demo(pin, n)`, where `n` is the length of pixels in the neopixels array. 
+Then go to the python shell, reboot MicroPython with `Ctrl-D` (to load the `main.py` file) and run the function `demo(pin, n)`, where `n` is the length of pixels in the neopixels array. 
 
     $ bin/shell
+    [Ctrl-D]
 
+    PYB: soft reboot
+    #21 ets_task(40100164, 3, 3fff8398, 4)
+    could not open file 'boot.py' for reading
+    MicroPython v1.8.7-7-gb5a1a20a3 on 2017-01-09; ESP module with ESP8266
+    Type "help()" for more information.
     >>> demo(pin=14, n=8)
 
 ### Resources
