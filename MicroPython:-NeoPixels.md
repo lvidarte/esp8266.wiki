@@ -32,11 +32,11 @@ To set the colour of pixels use:
     >>> np[1] = (0, 128, 0) # set to green, half brightness
     >>> np[2] = (0, 0, 64)  # set to blue, quarter brightness
 
-Then use the write() method to output the colours to the LEDs:
+Then use the `write()` method to output the colours to the LEDs:
 
     >>> np.write()
 
-To set a random color you can use the getrandbits() function
+To set a random color you can use the `getrandbits()` function
 
     >>> from urandom import getrandbits
     >>> for i in np.n:
