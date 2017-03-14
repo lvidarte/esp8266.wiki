@@ -1,3 +1,7 @@
+[[imgs/switches.png]]
+
+### Schematic
+
 [[https://raw.githubusercontent.com/lvidarte/esp8266/master/examples/button/button.png]]
 
 ### Download the project
