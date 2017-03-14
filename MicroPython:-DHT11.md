@@ -53,7 +53,7 @@ See the full code [here](https://github.com/lvidarte/esp8266/blob/master/example
 
 ### Install the code
 
-Go to the [examples/dht11/src/python](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/python) folder and update the `boot.py` file with your WiFi essid and password, and the `main.py` file with the Phant host and keys. Then upload the files with the ampy tool, using the script:
+Go to the [examples/dht11/src/python](https://github.com/lvidarte/esp8266/blob/master/examples/dht11/src/python) folder and update the `boot.py` file with your WiFi essid and password, and the `main.py` file with the Phant host and keys. Then upload the files with the [ampy](https://github.com/adafruit/ampy) tool, using the script:
 
     $ ./bin/put.sh
 
