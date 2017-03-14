@@ -6,12 +6,12 @@ To create a NeoPixel object do the following:
 
     >>> from machine import Pin
     >>> from neopixel import NeoPixel
-    >>> np = NeoPixel(Pin(14), 10)
+    >>> np = NeoPixel(Pin(14), 8)
 
-This configures a NeoPixel strip on GPIO4 with 10 pixels. You can adjust the “14” (pin number) and the “10” (number of pixel) to suit your set up.
+This configures a NeoPixel strip on GPIO14 with 8 pixels. You can adjust the “14” (pin number) and the “10” (number of pixel) to suit your set up.
 
-    >>> for i in range(8):
-    ...     print(i, np[i])
+    >>> for i, pixel in enumerate(np):
+    ...     print(i, pixel)
     ...     
     ...     
     ... 
@@ -37,8 +37,8 @@ Then use the write() method to output the colours to the LEDs:
 To set a random color you can use the getrandbits() function
 
     >>> from urandom import getrandbits
-    >>> for i in range(8):
-    ...     np[i] = (getrandbits(8),getrandbits(8),getrandbits(8))
+    >>> for i in np.n:
+    ...     np[i] = (getrandbits(8), getrandbits(8), getrandbits(8))
     ...     
     ...     
     ... 
