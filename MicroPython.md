@@ -14,6 +14,7 @@ MicroPython aims to implement the Python 3.4 standard, and most of the features 
 * Kickstarter Updates: [https://www.kickstarter.com/projects/214379695/micropython-on-the-esp8266-beautifully-easy-iot/updates](https://www.kickstarter.com/projects/214379695/micropython-on-the-esp8266-beautifully-easy-iot/updates)
 * Try micropython live!: [http://micropython.org/live/](http://micropython.org/live/)
 * Microcontrollers with micropython: [https://www.pycom.io/](https://www.pycom.io/)
+* Adafruit Learn: [MicroPython series, by Tony DiCola](https://learn.adafruit.com/users/tdicola)
 * Adafruit MicroPython Fork: [CircuitPython](https://blog.adafruit.com/2017/01/09/welcome-to-the-adafruit-circuitpython-beta/)
 
 ## TOC
