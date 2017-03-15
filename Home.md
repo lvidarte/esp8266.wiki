@@ -34,6 +34,7 @@ The chip first came to the attention of western makers in August 2014 with the [
 * NodeMCU started on 13 Oct 2014
 * [NodeMCU v0.1](https://github.com/nodemcu/nodemcu-devkit-v1.0/blob/master/NODEMCU_DEVKIT_V1.0.PDF) was released on May 14, 2015
 * [ESP8266 Arduino Core](https://github.com/esp8266/Arduino) by Ivan Grokhotkov, [v1.0](http://www.arduinesp.com/download) released on July 2015
+* Micropython for ESP8266 first release ([v1.4.4](http://docs.micropython.org/en/v1.4.4/esp8266/)) on Mar 2016
 
 ### Ref
 
