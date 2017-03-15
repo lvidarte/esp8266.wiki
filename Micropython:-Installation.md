@@ -25,3 +25,9 @@
     Wrote 589824 bytes at 0x0 in 51.3 seconds (92.0 kbit/s)...
     Leaving…
 
+### Helpers
+
+There is two script to do this
+
+    $ bin/esptool-install.sh
+    $ bin/micropython-download-n-flash.sh
