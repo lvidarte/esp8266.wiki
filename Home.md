@@ -21,6 +21,16 @@ The ESP8266 is a low-cost Wi-Fi chip with full TCP/IP stack and MCU (Micro Contr
 * UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 * 1 10-bit ADC
 
-The chip first came to the attention of western makers in August 2014 with the [[ESP‐01]] module, made by a third-party manufacturer, AI-Thinker. 
+The chip first came to the attention of western makers in August 2014 with the [[ESP‐01]] module, made by a third-party manufacturer, AI-Thinker.
+
+### History
+
+* ESP8266 First specs appeared in 2013
+* ESP8266 First release in the summer of 2014
+* ESP-01 module first release: August 2014
+* NodeMCU started on 13 Oct 2014
+* [NodeMCU v0.1](https://github.com/nodemcu/nodemcu-devkit-v1.0/blob/master/NODEMCU_DEVKIT_V1.0.PDF) was released on May 14, 2015
+
+[What Is The ESP8266 And Why Is It So Popular?](http://learn.acrobotic.com/tutorials/post/what-is-the-esp8266)
 
 
