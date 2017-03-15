@@ -43,7 +43,7 @@ Then use the `write()` method to output the colours to the LEDs:
 To set a random color you can use the `getrandbits()` function
 
     >>> from urandom import getrandbits
-    >>> for i in np.n:
+    >>> for i in range(np.n):
     ...     np[i] = (getrandbits(8), getrandbits(8), getrandbits(8))
     ...     
     ...     
