@@ -12,19 +12,19 @@ There are two ways to access the REPL: either via a wired connection through the
 
 The REPL is always available on the UART0 serial peripheral, which is connected to the pins GPIO1 for TX and GPIO3 for RX. The baudrate of the REPL is 115200.
 
-> Press `Crtl-D` to reboot MicroPython to see the prompt after the serial login.
+> Press `Crtl-d` (`C-d`) to reboot MicroPython to see the prompt after the serial login.
 
-Using screen (Ctrl-a + k to exit)
+Using screen (`C-a k` to exit)
 
     $ screen /dev/ttyUSB0 115200
 
-    [Press Ctrl-D]
+    [Press C-d]
 
     MicroPython v1.8.7-7-gb5a1a20a3 on 2017-01-09; ESP module with ESP8266
     Type "help()" for more information.
     >>>
 
-Using picocom (Ctrl-a + x to exit)
+Using picocom (`C-a C-x` to exit)
 
     $ picocom -b115200 /dev/ttyUSB0
     picocom v1.7
@@ -48,7 +48,7 @@ Using picocom (Ctrl-a + x to exit)
     Removing stale lock: /var/lock/LCK..ttyUSB0
     Terminal ready
 
-    [Press Ctrl-D]
+    [Press C-d]
 
     MicroPython v1.8.7-7-gb5a1a20a3 on 2017-01-09; ESP module with ESP8266
     Type "help()" for more information.
