@@ -12,6 +12,8 @@ There are two ways to access the REPL: either via a wired connection through the
 
 The REPL is always available on the UART0 serial peripheral, which is connected to the pins GPIO1 for TX and GPIO3 for RX. The baudrate of the REPL is 115200.
 
+> Press `Crtl-D` to reboot MicroPython to see the prompt after the serial login.
+
 Using screen
 
     $ screen /dev/ttyUSB0 115200
