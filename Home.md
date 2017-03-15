@@ -25,7 +25,7 @@ The chip first came to the attention of western makers in August 2014 with the [
 
 ### History
 
-* Arduino Project born in 2005
+* [Arduino Project](http://creativityprojects.blogspot.com.ar/2013/03/history-of-arduino_4195.html) born in 2005
 * [Arduino UNO](http://www.arduino.org/products/boards/arduino-uno) R1 relased on Sep 2010
 * ESP8266 First specs appeared in 2013
 * ESP8266 First release in the summer of 2014
