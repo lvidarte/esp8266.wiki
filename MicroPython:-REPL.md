@@ -15,6 +15,8 @@ The REPL is always available on the UART0 serial peripheral, which is connected 
 Using screen
 
     $ screen /dev/ttyUSB0 115200
+    [Ctrl-D]
+
     MicroPython v1.8.7-7-gb5a1a20a3 on 2017-01-09; ESP module with ESP8266
     Type "help()" for more information.
     >>>
