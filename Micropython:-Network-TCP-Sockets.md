@@ -16,3 +16,14 @@ Now that we are connected we can download and display the data:
     ...     data = s.recv(500)
     ...     print(str(data, 'utf8'), end='')
     ...
+
+### More abstraction
+
+MicroPython comes with the module `urequests` which is a very small port from the [requests](http://docs.python-requests.org/en/master/) library.
+
+    >>> import urequests 
+    >>> r = urequests.get("https://en.wikipedia.org/w/api.php?action=opensearch&search=micropython&limit=1&format=json").json()
+    >>> r
+    ['micropython', ['MicroPython'], ['MicroPython  is an software implementation of the Python 3 programming language, written in C, that is optimized to run on a microcontroller.'], ['https://en.wikipedia.org/wiki/MicroPython']]
+    >>> r[-1][0]
+    'https://en.wikipedia.org/wiki/MicroPython'
