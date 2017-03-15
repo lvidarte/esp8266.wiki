@@ -29,3 +29,9 @@ A light-emitting diode (LED) is a semiconductor device that emits visible light 
 
     def led_toggle():
         led.value(not led.value())
+
+Now we can use this function to blink the LED
+
+    while True:
+        led_toggle()
+        sleep(1)
