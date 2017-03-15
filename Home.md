@@ -31,6 +31,8 @@ The chip first came to the attention of western makers in August 2014 with the [
 * NodeMCU started on 13 Oct 2014
 * [NodeMCU v0.1](https://github.com/nodemcu/nodemcu-devkit-v1.0/blob/master/NODEMCU_DEVKIT_V1.0.PDF) was released on May 14, 2015
 
-[What Is The ESP8266 And Why Is It So Popular?](http://learn.acrobotic.com/tutorials/post/what-is-the-esp8266)
+### Ref
+
+* [What Is The ESP8266 And Why Is It So Popular?](http://learn.acrobotic.com/tutorials/post/what-is-the-esp8266)
 
 
