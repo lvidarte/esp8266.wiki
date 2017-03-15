@@ -29,7 +29,7 @@ You can configure the module to connect to your own network using the STA_IF int
     >>> print(sta_if.ifconfig())
     ('10.100.210.153', '255.255.255.0', '10.100.210.254', '8.8.8.8')
 
-Here is a function you can run (or put in your boot.py file) to automatically connect to your WiFi network:
+Here is a function you can run (or put in your `boot.py` file) to automatically connect to your WiFi network:
 
     def do_connect():
         import network
