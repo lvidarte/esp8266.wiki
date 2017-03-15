@@ -25,11 +25,15 @@ The chip first came to the attention of western makers in August 2014 with the [
 
 ### History
 
+* Arduino Project idea born in 2005
+* [Arduino UNO](http://www.arduino.org/products/boards/arduino-uno) R1 relased on Sep 2010
 * ESP8266 First specs appeared in 2013
 * ESP8266 First release in the summer of 2014
+* [Micropython](http://micropython.org/) by Damien George, v1.0 released on May 2014
 * ESP-01 module first release: August 2014
 * NodeMCU started on 13 Oct 2014
 * [NodeMCU v0.1](https://github.com/nodemcu/nodemcu-devkit-v1.0/blob/master/NODEMCU_DEVKIT_V1.0.PDF) was released on May 14, 2015
+* [ESP8266 Arduino Core](https://github.com/esp8266/Arduino) by Ivan Grokhotkov, [v1.0](http://www.arduinesp.com/download) released on July 2015
 
 ### Ref
 
