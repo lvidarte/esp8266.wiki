@@ -23,6 +23,10 @@ The ESP8266 is a low-cost Wi-Fi chip with full TCP/IP stack and MCU (Micro Contr
 
 The chip first came to the attention of western makers in August 2014 with the [[ESP‐01]] module, made by a third-party manufacturer, AI-Thinker.
 
+### Power Consumption
+
+[[imgs/esp8266_comsumption.jpg]]
+
 ### History
 
 * [Arduino Project](http://creativityprojects.blogspot.com.ar/2013/03/history-of-arduino_4195.html) born in 2005
