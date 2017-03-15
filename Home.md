@@ -20,7 +20,7 @@ The ESP8266 is a low-cost Wi-Fi chip with full TCP/IP stack and MCU (Micro Contr
 * I²S interfaces with DMA (sharing pins with GPIO)
 * UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 * 1 10-bit ADC
-
+
 The chip first came to the attention of western makers in August 2014 with the [[ESP‐01]] module, made by a third-party manufacturer, AI-Thinker.
 
 ### History
