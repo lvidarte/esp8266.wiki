@@ -25,7 +25,7 @@ The chip first came to the attention of western makers in August 2014 with the [
 
 ### Power Consumption
 
-[[imgs/esp8266_comsumption.jpg]]
+[[imgs/esp8266_consumption.jpg]]
 
 ### History
 
