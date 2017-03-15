@@ -104,6 +104,6 @@ If your board has an LED attached to GPIO2 (the ESP-12 modules do) then you can 
 * Input history with Up and Down keys
 * Tab completion
 * Line continuation and auto-indent
-* Paste mode (Ctrl-E)
-* Soft reset (Ctrl-D)
+* Paste mode (`C-e`)
+* Soft reset (`C-d`)
 
