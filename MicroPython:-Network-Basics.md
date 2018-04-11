@@ -23,7 +23,7 @@ You can configure the module to connect to your own network using the STA_IF int
     >>> import network
     >>> sta_if = network.WLAN(network.STA_IF)
     >>> sta_if.active(True)
-    >>> sta_if.connect('GLBTD-Guest', 'gl0b4nt4nd1l')
+    >>> sta_if.connect('<essid>', '<password>')
     >>> sta_if.isconnected()
     True
     >>> print(sta_if.ifconfig())
