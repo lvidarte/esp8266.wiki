@@ -1,6 +1,6 @@
 ### Download the firmware
 
-    $ curl -O -J http://micropython.org/resources/firmware/esp8266-20170108-v1.8.7.bin
+    $ curl -O -J http://micropython.org/resources/firmware/esp8266-20180511-v1.9.4.bin
 
 ### Firmware install
 
@@ -17,7 +17,7 @@
 
 <!-- -->
 
-    $ esptool.py -p /dev/ttyUSB0 write_flash -fm dio -fs 32m 0x00000 esp8266-20170108-v1.8.7.bin 
+    $ esptool.py -p /dev/ttyUSB0 write_flash -fm dio -fs 32m 0x00000 esp8266-20180511-v1.9.4.bin 
     esptool.py v1.3
     Connecting....
     Running Cesanta flasher stub...
